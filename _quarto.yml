@@ -5,7 +5,7 @@ project:
     - opendata.qmd
     - script.qmd
     - 30daymapchallenge.qmd
-    - 30daymapchallenge02.qmd 
+    - 30daymapchallenge-02.qmd 
     - Netzwerk.qmd
     - Vortrag.qmd
   output-dir: docs
