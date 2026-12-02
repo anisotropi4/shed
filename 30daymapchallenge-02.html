@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.3.340">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>SHED - 30 Day Map Challenge 02</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/videojs/video.min.js"></script>
+<link href="site_libs/quarto-contrib/videojs/video-js.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 20,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg navbar-dark ">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">SHED</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html" rel="" target="">
+ <span class="menu-text">index</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./opendata.html" rel="" target="">
+ <span class="menu-text">open data</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./script.html" rel="" target="">
+ <span class="menu-text">python script</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./30daymapchallenge.html" rel="" target="">
+ <span class="menu-text">30 day map challenge</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./30daymapchallenge-02.html" rel="" target="" aria-current="page">
+ <span class="menu-text">30 day map challenge 02</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./Netzwerk.html" rel="" target="">
+ <span class="menu-text">network visualisation</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./Vortrag.html" rel="" target="">
+ <span class="menu-text">talk pdf</span></a>
+  </li>  
+</ul>
+            <div class="quarto-navbar-tools ms-auto">
+</div>
+          </div> <!-- /navcollapse -->
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#it-starts" id="toc-it-starts" class="nav-link active" data-scroll-target="#it-starts">It Starts</a>
+  <ul class="collapse">
+  <li><a href="#reference-and-license" id="toc-reference-and-license" class="nav-link" data-scroll-target="#reference-and-license">Reference and License</a></li>
+  </ul></li>
+  <li><a href="#week-1" id="toc-week-1" class="nav-link" data-scroll-target="#week-1">Week 1</a>
+  <ul class="collapse">
+  <li><a href="#plantro-to-the-intro" id="toc-plantro-to-the-intro" class="nav-link" data-scroll-target="#plantro-to-the-intro">2026-11-01 Plantro to the Intro</a></li>
+  <li><a href="#points" id="toc-points" class="nav-link" data-scroll-target="#points">2026-11-01 “Points”</a></li>
+  <li><a href="#lines" id="toc-lines" class="nav-link" data-scroll-target="#lines">2026-11-02 “Lines”</a></li>
+  <li><a href="#outro-to-the-plantro" id="toc-outro-to-the-plantro" class="nav-link" data-scroll-target="#outro-to-the-plantro">2026-11-02 Outro to the Plantro</a></li>
+  <li><a href="#polygons" id="toc-polygons" class="nav-link" data-scroll-target="#polygons">2026-11-03 “Polygons”</a></li>
+  <li><a href="#clusters" id="toc-clusters" class="nav-link" data-scroll-target="#clusters">2026-11-04 “Clusters”</a></li>
+  <li><a href="#senses-sight" id="toc-senses-sight" class="nav-link" data-scroll-target="#senses-sight">2025-11-05 “Senses: Sight”</a></li>
+  <li><a href="#vintage" id="toc-vintage" class="nav-link" data-scroll-target="#vintage">2026-11-06 “Vintage”</a></li>
+  <li><a href="#minute-map" id="toc-minute-map" class="nav-link" data-scroll-target="#minute-map">2026-11-07 “10 Minute Map”</a></li>
+  </ul></li>
+  <li><a href="#week-2" id="toc-week-2" class="nav-link" data-scroll-target="#week-2">Week 2</a>
+  <ul class="collapse">
+  <li><a href="#in-media-res" id="toc-in-media-res" class="nav-link" data-scroll-target="#in-media-res">In Media Res</a></li>
+  <li><a href="#utopia" id="toc-utopia" class="nav-link" data-scroll-target="#utopia">2026-11-08 “Utopia”</a></li>
+  <li><a href="#urban-rural" id="toc-urban-rural" class="nav-link" data-scroll-target="#urban-rural">2026-11-09 “Urban-rural”</a></li>
+  <li><a href="#prompting-only" id="toc-prompting-only" class="nav-link" data-scroll-target="#prompting-only">2026-11-10 “Prompting only”</a></li>
+  <li><a href="#senses-sound" id="toc-senses-sound" class="nav-link" data-scroll-target="#senses-sound">2026-11-11 “Senses: Sound”</a></li>
+  <li><a href="#power" id="toc-power" class="nav-link" data-scroll-target="#power">2026-11-12 “Power”</a></li>
+  <li><a href="#interactions" id="toc-interactions" class="nav-link" data-scroll-target="#interactions">2026-11-13 “Interactions”</a></li>
+  <li><a href="#borgesian-map" id="toc-borgesian-map" class="nav-link" data-scroll-target="#borgesian-map">2026-11-14 “Borgesian map”</a></li>
+  </ul></li>
+  <li><a href="#week-3" id="toc-week-3" class="nav-link" data-scroll-target="#week-3">Week 3</a>
+  <ul class="collapse">
+  <li><a href="#zeno-all-the-way-down" id="toc-zeno-all-the-way-down" class="nav-link" data-scroll-target="#zeno-all-the-way-down">Zeno all the way down</a></li>
+  <li><a href="#inside-out" id="toc-inside-out" class="nav-link" data-scroll-target="#inside-out">2026-11-15 “Inside Out”</a></li>
+  <li><a href="#collaborative-map" id="toc-collaborative-map" class="nav-link" data-scroll-target="#collaborative-map">2026-11-16 “Collaborative map”</a></li>
+  <li><a href="#light-dark" id="toc-light-dark" class="nav-link" data-scroll-target="#light-dark">2025-11-17 “Light &amp; dark”</a></li>
+  <li><a href="#null" id="toc-null" class="nav-link" data-scroll-target="#null">2026-11-18 “NULL”</a></li>
+  <li><a href="#senses-smell" id="toc-senses-smell" class="nav-link" data-scroll-target="#senses-smell">2025-11-19 “Senses: Smell”</a></li>
+  <li><a href="#hexagons" id="toc-hexagons" class="nav-link" data-scroll-target="#hexagons">2026-11-20 “Hexagons”</a></li>
+  <li><a href="#openstreetmap" id="toc-openstreetmap" class="nav-link" data-scroll-target="#openstreetmap">2025-11-21 “OpenStreetMap”</a></li>
+  </ul></li>
+  <li><a href="#week-4" id="toc-week-4" class="nav-link" data-scroll-target="#week-4">Week 4</a>
+  <ul class="collapse">
+  <li><a href="#plantro-to-the-outro" id="toc-plantro-to-the-outro" class="nav-link" data-scroll-target="#plantro-to-the-outro">Plantro to the Outro</a></li>
+  <li><a href="#projections" id="toc-projections" class="nav-link" data-scroll-target="#projections">2026-11-22 “Projections”</a></li>
+  <li><a href="#senses-taste" id="toc-senses-taste" class="nav-link" data-scroll-target="#senses-taste">2026-11-23 “Senses: Taste”</a></li>
+  <li><a href="#network" id="toc-network" class="nav-link" data-scroll-target="#network">2026-11-24 “Network”</a></li>
+  <li><a href="#is-this-a-map" id="toc-is-this-a-map" class="nav-link" data-scroll-target="#is-this-a-map">2026-11-25 “Is this a map?”</a></li>
+  <li><a href="#water" id="toc-water" class="nav-link" data-scroll-target="#water">2026-11-26 “Water”</a></li>
+  <li><a href="#new-tool" id="toc-new-tool" class="nav-link" data-scroll-target="#new-tool">2026-11-27 “New tool”</a></li>
+  <li><a href="#sense-feeling" id="toc-sense-feeling" class="nav-link" data-scroll-target="#sense-feeling">2026-11-28 “Sense: Feeling”</a></li>
+  <li><a href="#raster" id="toc-raster" class="nav-link" data-scroll-target="#raster">2026-11-29 “Raster”</a></li>
+  <li><a href="#pen-paper" id="toc-pen-paper" class="nav-link" data-scroll-target="#pen-paper">2025-11-30 “Pen &amp; paper”</a></li>
+  <li><a href="#schlusssatz" id="toc-schlusssatz" class="nav-link" data-scroll-target="#schlusssatz">Schlusssatz</a></li>
+  </ul></li>
+  <li><a href="#how-it-ends" id="toc-how-it-ends" class="nav-link" data-scroll-target="#how-it-ends">How It Ends</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">30 Day Map Challenge 02</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+</header>
+
+<section id="it-starts" class="level2">
+<h2 class="anchored" data-anchor-id="it-starts">It Starts</h2>
+<p>This a summary of my 30 Day Map Challenge 2026. Unlike last year, in a more considered moment on the 10<sup>th</sup> October 2026 I remembered that there would be a challenge again this year and thought it was time to make a few maps again. Three weeks ahead of time, I started this and draft and update with the associated social-media <a href="https://fosstodon.org/deck/@wnd">fosstodon</a> toots.</p>
+<section id="reference-and-license" class="level3">
+<h3 class="anchored" data-anchor-id="reference-and-license">Reference and License</h3>
+<p>This is published under <a href="https://creativecommons.org/licenses/by/4.0/deed.en">CC BY 4.0 Attribution</a> and details about the <a href="https://anisotropi4.github.io/shed/opendata.html">licenses and open data used</a>.</p>
+</section>
+</section>
+<section id="week-1" class="level2">
+<h2 class="anchored" data-anchor-id="week-1">Week 1</h2>
+<section id="plantro-to-the-intro" class="level3">
+<h3 class="anchored" data-anchor-id="plantro-to-the-intro">2026-11-01 Plantro to the Intro</h3>
+<p>This year my motivatation is a clearer. Last year was a stretch last year, in part as I started in media res. This year I have plan and now see it as externalized expression of a midlife crisis. Some people break-things up, buy a daft car or take to wearing Lederhosen, I will spend a month drawing maps. I must have seem someone toot or post about the #30DayMapChallenge2025 last year, this year it is going to be prepared for.</p>
+</section>
+<section id="points" class="level3">
+<h3 class="anchored" data-anchor-id="points"><a href="https://fosstodon.org/@wnd/117541095399297863">2026-11-01 “Points”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>The first #30MapsInAMonth begins with an EPSG:8857 equal area world map projection maps using <a href="https://hub.worldpop.org/project/categories?id=3">#WorldPop</a> 1km² population data for 2025 aggregated by applying a <a href="https://pysal.org/tobler/stable/">Tobler</a> area weighted interperpolation to the <a href="https://h3geo.org/">h3geo</a> at resolution 02 and 03. Due to the data size, this uses a bespoke interpolation implementation.</p>
+<p>#30DayMapChallenge #Population #Tobler</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<p><img src="30-day-02/01/world-h3-02.png" class="lightbox img-fluid" alt="A world map using the EPSG:8857 equal area projection showing interperpolated population centres with diameter proportional to population count on a h3 resolution 02 hexagon grid."></p>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<p><img src="30-day-02/01/world-h3-03.png" class="lightbox img-fluid" alt="A world map using the EPSG:8857 equal area projection showing interperpolated population centres with diameter proportional to population count on a h3 resolution 03 hexagon grid."></p>
+</div>
+</div>
+</div>
+</section>
+<section id="lines" class="level3">
+<h3 class="anchored" data-anchor-id="lines"><a href="https://fosstodon.org/@wnd/117545822650724912">2026-11-02 “Lines”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the second #30MapsInAMonth the theme is lines, so here are two maps using <a href="https://pypi.org/project/topojson/">TopoJSON</a> simplification to maps that show the global heavy-rail network track-model. This uses <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> track and meta data.</p>
+<p>#rail #network #30DayMapChallenge #HighSpeed #ElectrifyAllThings</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<p><img src="30-day-02/02/world-topo-hs-215.4.png" class="lightbox img-fluid" alt="A map showing the global heavy rail network model as lines. Orange indicates conventional speed network, red high-speed network"></p>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<p><img src="30-day-02/02/world-topo-fizzy-215.4.png" class="lightbox img-fluid" alt="A map showing the global heavy rail network model as lines. Black indicates diesel, red 25kV AC Overhead Line Electrification (OLE) and green third/fourth rail DC electrification"></p>
+</div>
+</div>
+</div>
+</section>
+<section id="outro-to-the-plantro" class="level3">
+<h3 class="anchored" data-anchor-id="outro-to-the-plantro"><a href="">2026-11-02 Outro to the Plantro</a></h3>
+<p>As with last year:</p>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>I’m never sure about this, but when I decided to prepare for the #30DayMapChallenge by looking at things I have mapped over the last year, my conclusion is I suffer from a rather myopic approach to the topics I visualise…#rail #transport #infrastructure #population #Europe…I hope to go a little more global this year…</p>
+</div>
+</div>
+</div>
+</section>
+<section id="polygons" class="level3">
+<h3 class="anchored" data-anchor-id="polygons"><a href="https://fosstodon.org/@wnd/117551645770908682">2026-11-03 “Polygons”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the third #30MapsInAMonth the theme is polygons, so here are four global EPSG:8857 equal area projection maps made with <a href="https://hub.worldpop.org/project/categories?id=3">#WorldPop</a> 1km² population data for 2025 aggregated by applying a <a href="https://pysal.org/tobler/stable/">Tobler</a> area weighted interperpolation on <a href="https://a5-geo.org/">A5</a> pentagons at resolution 02 to 05. Due to the data size, this uses a bespoke interpolation implementation.</p>
+<p>#world #population #30DayMapChallenge</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/03/a5-02.png" class="lightbox img-fluid figure-img" alt="A global population map projection on a A5 coarse resolution pentagon grid showing interperpolated population count in orange with colour intensity proportional to population count."></p>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/03/a5-03.png" class="lightbox img-fluid figure-img" alt="A global population map projection on a intermediate coarse A5 resolution pentagon grid showing interperpolated population count in orange with colour intensity proportional to population count."></p>
+</figure>
+</div>
+</div>
+</div>
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/03/a5-04.png" class="lightbox img-fluid figure-img" alt="A global population map projection on a A5 medium resolution pentagon grid showing interperpolated population count in orange with colour intensity proportional to population count."></p>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/03/a5-05.png" class="lightbox img-fluid figure-img" alt="A global population map projection on a A5 finer resolution pentagon grid showing interperpolated population count in orange with colour intensity proportional to population count."></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="clusters" class="level3">
+<h3 class="anchored" data-anchor-id="clusters"><a href="https://fosstodon.org/@wnd/117557194991923783">2026-11-04 “Clusters”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the fourth #30MapsInAMonth is about clusters so here is a map of concentric circles up to 4km diameter centred on railway station locations in the GB timetable* also based on population density using <a href="https://hub.worldpop.org/project/categories?id=3">#WorldPop</a> 100m² population data for 2025. The colour density is proportional the logarithmic to the aggregated population density for that circle.</p>
+<p>* that is with planned stop at a location with a three letter CRS code in the Common Interface File (CIF) from the <a href="https://raildata.org.uk">Rail Data Marketplace (RDM)</a>.</p>
+<p>#rail #cluster #hinterland #station #30DayMapChallenge</p>
+</div>
+</div>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/04/CRS-circle-01.png" class="lightbox img-fluid figure-img" style="width:50.0%" alt="A map showing orange filled concentric circles centred on locations in the British rail timetable. The colour is a logarithmic scale related to the aggregated population count within a given circle."></p>
+</figure>
+</div>
+</section>
+<section id="senses-sight" class="level3">
+<h3 class="anchored" data-anchor-id="senses-sight"><a href="https://fosstodon.org/@wnd/117560636424956209">2025-11-05 “Senses: Sight”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the fifth #30MapsInAMonth as the theme is sight, here is a #viewshed from an historical #BearPit showing the limits of vision. The images then consist of a panoramic view of limited sight line from the pit, then represented as monochrome and inverse. The final image is of the #SteelBear at the bottom of the pit.</p>
+<p>(This is a wee bit early as I’m traveling tomorrow.)</p>
+<p>#30DayMapChallenge</p>
+</div>
+</div>
+</div>
+<div data-layer-ncol="1">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/05/bear-surround-03.jpg" class="lightbox img-fluid figure-img" alt="A monochromatic, panoramic picture from the bottom of a bearpit showing the sightline conisting of the wall, railings, surrrounding vegetation and sky."></p>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/05/bear-surround-02.jpg" class="lightbox img-fluid figure-img" alt="An inverse-monochromatic, panoramic picture from the bottom of a bearpit showing the sightline conisting of the wall, railings, surrrounding vegetation and sky."></p>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/05/bear-surround-01.jpg" class="lightbox img-fluid figure-img" alt="A panoramic picture from the bottom of a bearpit showing the sightline conisting of the wall, railings, surrrounding vegetation and sky."></p>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/05/bear-02.jpg" class="lightbox img-fluid figure-img" alt="A panoramic view of a steel bear in a bearpit."></p>
+</figure>
+</div>
+</div>
+</section>
+<section id="vintage" class="level3">
+<h3 class="anchored" data-anchor-id="vintage"><a href="https://fosstodon.org/@wnd/117566269048208009">2026-11-06 “Vintage”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the sixth #30MapsInAMonth is a “vintage” map showing the aggregated rail passenger flow for the aggregated origin-destination flow for 2024-25 from the <a href="raildata.org.uk">RailDataMarketplace</a> in the style of The Reshaping of the British Railways Report from 1963, also know as the <a href="https://en.wikipedia.org/wiki/Beeching_cuts">Beeching Axe</a>. More detail about the project and data aggregation <a href="https://github.com/anisotropi4/kingfisher#kingfisher">is available here</a>.</p>
+<p>(A bit early as I’m traveling again tomorrow.)</p>
+<p>#population #Beeching #30DayMapChallenge #OpenData #RDM</p>
+</div>
+</div>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/06/j2-beeching-04.png" class="lightbox img-fluid figure-img" style="width:50.0%" alt="A black and white map of Britain showing aggregated passenger traffic with line width scaled by weekly passenger count"></p>
+</figure>
+</div>
+</section>
+<section id="minute-map" class="level3">
+<h3 class="anchored" data-anchor-id="minute-map"><a href="https://fosstodon.org/@wnd/117574968074908918">2026-11-07 “10 Minute Map”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the seventh #30MapsInAMonth is a 10 minute map using Linien VVS public transport network for the city of Stüttgart overlayed on a Digital Elevation Model (DEM).</p>
+<p>I don’t know if it is right or makes sense but 10 minutes isn’t that long.</p>
+<p>#rail #PublicTransport #elevation #services #OpenData</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 100.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/07/stuttgart-01.png" class="lightbox img-fluid figure-img" alt="Here is a map showing the public transport network as lines with colour indicating the different services overlay on  a contour map showing height contours at 50m intervals. "></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="week-2" class="level2">
+<h2 class="anchored" data-anchor-id="week-2">Week 2</h2>
+<section id="in-media-res" class="level3">
+<h3 class="anchored" data-anchor-id="in-media-res">In Media Res</h3>
+<p>After a week, having prepared for this it feel that, this is less painful than last year. Yet pride cometh before a fall.</p>
+</section>
+<section id="utopia" class="level3">
+<h3 class="anchored" data-anchor-id="utopia"><a href="https://fosstodon.org/@wnd/117581429683597866">2026-11-08 “Utopia”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the eighth #30MapsInAMonth maps is a utopian view of a global railway with two EPSG:8857 equal area projection maps showing idealized conventional and high-speed rail networks based on population global density distribution using <a href="https://hub.worldpop.org/project/categories?id=3">WorldPop</a> 1km² populations dataset aggregated onto different scale <a href="https://a5geo.org">a5 pentagons</a>. The choice of pentagon scale is arbitrary.</p>
+<p>Background to this is in my talk at <a href="https://talks.osgeo.org/foss4g-uk-2026/talk/MLXEFE/"><span class="citation" data-cites="FOSS4G:UK">@FOSS4G:UK</span> 2026-10-13</a>.</p>
+<p>#rail #InternationTravel #OpenData #30dayMapChallenge</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/08/world-a5-utopia-03.png" class="lightbox img-fluid figure-img" alt="A map showing a theoretical global traffic network based on Delanay grid of urban population centres at A5 pentagons at 03 scale in grey. The route choice is made using weighted edges using a gravity model and simplified using a minimum-spanning tree network. Orange lines denote conventional rail and red proposed high-speed lines."></p>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/08/world-a5-utopia-04.png" class="lightbox img-fluid figure-img" alt="A map showing a theoretical global traffic network based on Delanay grid of urban population centres at A5 pentagons at 04 scale in grey. The route choice is made using weighted edges using a gravity model and simplified using a minimum-spanning tree network. Orange lines denote conventional rail and red proposed high-speed lines."></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="urban-rural" class="level3">
+<h3 class="anchored" data-anchor-id="urban-rural"><a href="https://fosstodon.org/@wnd/117588178613218661">2026-11-09 “Urban-rural”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the ninth #30MapsInAMonth is a short one of the theme of rural/urban with EPSG:8857 equal area world map projection maps showing the global population density based on the using <a href="https://hub.worldpop.org/project/categories?id=3">#WorldPop</a> 1km² population data but with areas classified under the <a href="https://human-settlement.emergency.copernicus.eu/download.php?ds=ucdb">Copernicus Global Human Settlement Layer (#GHSL)</a> as urban removed. It is probably better viewed magnified and could be argued that this is more Rural-urban.</p>
+<p>#urban #rural #population #OpenData #30dayMapChallenge</p>
+</div>
+</div>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/09/world-03.png" class="lightbox img-fluid figure-img" style="width:80.0%" alt="A global map showing population distribution in orange with colour scaled logarithmically and urban centres classified under GHSL removed."></p>
+</figure>
+</div>
+</section>
+<section id="prompting-only" class="level3">
+<h3 class="anchored" data-anchor-id="prompting-only"><a href="https://fosstodon.org/@wnd/117591000155646984">2026-11-10 “Prompting only”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>The tenth #30MapsInAMonth is about AI prompting. I tried this and feel ick for having tried this. I don’t how many tokens were burnt, as I used a free access tier #Gemini. First image I asked for a travel route from Longsight in Manchester to Netheredge in Sheffield, and a watershed map of Sheffield in the style of the Aphex Twins Collapse EP cover. These were the least worst out of 10.</p>
+<p>Groveling apologies to <a href="https://www.moma.org/artists/39654-peter-saville">Peter Saville</a> and others at Faç, and the <a href="https://bleep.com/release/106868-aphex-twin-collapse-ep">Collapse EP graphic designer</a>. Of which these are a poor imitation.</p>
+<p>#AI #prompt #30dayMapChallenge</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/10/Gemini_Generated_Image_Hacienda_Bus.jpg" class="lightbox img-fluid figure-img" alt="A visualisation showing the public transport services for a journey from Longsight, Manchester to Netheredge, Sheffield as a nightclub flyer Haçienda rendered by Google Gemini."></p>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/10/Gemini_Generated_Image_watershed.jpg" class="lightbox img-fluid figure-img" alt="A visualisation showing river watershed for Sheffield in the style of the Collapse EP cover rendered by Google Gemini."></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="senses-sound" class="level3">
+<h3 class="anchored" data-anchor-id="senses-sound"><a href="https://fosstodon.org/@wnd/117599576864076039">2026-11-11 “Senses: Sound”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>The eleventh #30MapsInAMonth is about sound. As #rail transport, especially #freight, here are three visualisations showing measured noise levels in Nordrhein-Westfalen, around Berlin Hbf, Köln and Hamburg.</p>
+<p>Using the <a href="https://mobilithek.info/offers/922109165921083392">DBInfraGO Lärm an Schienenwegen</a> dataset.</p>
+<p>#OpenData #30dayMapChallenge #sound #DBInfraGo</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/11/NRWf-01.png" class="lightbox img-fluid figure-img" alt="A visualisation showing rail related noise in red in Nordrhein-Westfahlen. Colour increased with sound intensity."></p>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/11/Berlin-01.png" class="lightbox img-fluid figure-img" alt="A visualisation showing rail related noise in red around Berlin Hbf. Colour increased with sound intensity."></p>
+</figure>
+</div>
+</div>
+</div>
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/11/Köln-01.png" class="lightbox img-fluid figure-img" alt="A visualisation showing rail related noise in red around Köln. Colour increased with sound intensity."></p>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/11/Hamburg-01.png" class="lightbox img-fluid figure-img" alt="A visualisation showing rail related noise in red around Hamburg. Colour increased with sound intensity."></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="power" class="level3">
+<h3 class="anchored" data-anchor-id="power"><a href="https://fosstodon.org/@wnd/117603224310700501">2026-11-12 “Power”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the twelfth #30MapsInAMonth today’s theme is power, so here are two maps using <a href="https://openstreetmap.org">OpenStreetMap</a> metadate to show the electrical power-grid, and renewable power generation and storage.</p>
+<p>#OpenData #30dayMapChallenge #electricity #PowerNetwork #renewable</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/12/world-sparkle-01.png" class="lightbox img-fluid figure-img" alt="A map the global electrical power network with colour indicating increasing voltage from purple to yellow."></p>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/12/world-sparkle-02.png" class="lightbox img-fluid figure-img" alt="A map of global electrical renewable power generation with purple squares showing wind-turbines, green diamonds photovoltaic solar-generation, and green circles battery-storage."></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="interactions" class="level3">
+<h3 class="anchored" data-anchor-id="interactions"><a href="https://fosstodon.org/@wnd/117610871122167158">2026-11-13 “Interactions”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the thirteenth #30MapsInAMonth is an interactive utopian view of a global railway with EPSG:8857 equal area projection maps showing <a href="https://anisotropi4.github.io/13/">idealized conventional (in orange) and high-speed rail (in red) networks</a> based on population global density distribution using <a href="https://hub.worldpop.org/project/categories?id=3">WorldPop</a> 1km² populations dataset aggregated an 04 scale <a href="https://a5geo.org">a5 pentagons</a>. With urban-centre points over 500k based on the Copernicus <a href="https://human-settlement.emergency.copernicus.eu/ghs_ucdb_2024.php">Global Human Settlement Layer (GHS) Urban Centre Database</a>.</p>
+<p>#rail #InternationTravel #OpenData #30dayMapChallenge</p>
+</div>
+</div>
+</div>
+</section>
+<section id="borgesian-map" class="level3">
+<h3 class="anchored" data-anchor-id="borgesian-map"><a href="https://fosstodon.org/@wnd/117614833407009021">2026-11-14 “Borgesian map”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the fourteenth #30MapsInAMonth the theme is a Borgesian map. Here is a map of my front room carpet at an approximate 1:1 scale. This is based on the idea that a fictional map could show “the scale of a mile to the mile.” For completeness, I should print this out and share a scan of the printout. Although we are not entering in the the realms of conceptual art, rather than a two-dimension graphical representation of the world.</p>
+<p>#30dayMapChallenge #Kunst #Borges</p>
+</div>
+</div>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/14/carpet-map-04.jpg" class="lightbox img-fluid figure-img" alt="A picture showing a monochrome render of the rectangular woven patterns on the carpet in my front room."></p>
+</figure>
+</div>
+</section>
+</section>
+<section id="week-3" class="level2">
+<h2 class="anchored" data-anchor-id="week-3">Week 3</h2>
+<section id="zeno-all-the-way-down" class="level3">
+<h3 class="anchored" data-anchor-id="zeno-all-the-way-down">Zeno all the way down</h3>
+<p>This is half-way point, 15-days left and one* map where I had no idea. But that is a whole lot better than last year…</p>
+<p>* “Senses: Feeling” is very much WHAT?!?</p>
+</section>
+<section id="inside-out" class="level3">
+<h3 class="anchored" data-anchor-id="inside-out"><a href="https://fosstodon.org/@wnd/117619842077271595">2026-11-15 “Inside Out”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the fifteenth #30MapsInAMonth the ask is an inside out map, so here is the a segment of the map and a sets of three two-dimensional Fourier transforms of the 1:1 Borgesian map from the previous day.</p>
+<p>A Fourier transform is “inside out” as it shows spacial frequency of components in an image. The diffuse ring structure corresponding to the thread pattern in the carpet, and the diagonal lines to the rectangular structure of the carpet pattern.</p>
+<p>It’s a shame it doesn’t look that interesting.</p>
+<p>#transformation #Borges #30dayMapChallenge</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/15/carpet-map-05.jpg" class="lightbox img-fluid figure-img" alt="A Borgesian &quot;map&quot; showing the colour pattern of my front room carpet."></p>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/15/fft-00.jpg" class="lightbox img-fluid figure-img" alt="A Borgesian &quot;map&quot; showing the Fourier transform of the red colour elements from the pattern of my front room carpet."></p>
+</figure>
+</div>
+</div>
+</div>
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/15/fft-01.jpg" class="lightbox img-fluid figure-img" alt="A Borgesian &quot;map&quot; showing the Fourier transform of the green colour elements from the pattern of my front room carpet."></p>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/15/fft-02.jpg" class="lightbox img-fluid figure-img" alt="A Borgesian &quot;map&quot; showing the Fourier transform of the blue colour elements from the pattern of my front room carpet."></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="collaborative-map" class="level3">
+<h3 class="anchored" data-anchor-id="collaborative-map"><a href="https://fosstodon.org/deck/@wnd/117625540858286279">2026-11-16 “Collaborative map”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the sixteenth #30MapsInAMonth is a collaborative map. Here are two maps showing the watershed shortest walking route to the urban metro and rail stations in London. This uses the <a href="https://human-settlement.emergency.copernicus.eu/ghs_ucdb_2024.php">Copernicus GHSL UCDB boundaries</a>, <a href="https://beta-naptan.dft.gov.uk/">NaPTAN</a> public-transport access points, population data from the <a href="https://hub.worldpop.org/project/categories?id=3">WorldPop</a> 100m² dataset, and highway, road and path data for routing, scaled to show the number of people who might take that path.</p>
+<p>The first shows routes based on <a href="https://osdatahub.os.uk/data/downloads/open/OpenRoads">Ordnance Survey Open Roads</a> and the second <a href="https://openstreetmap.org">OpenStreetMap</a>.</p>
+<p>#metro #Passenger #PublicTransport #GreatBritain #OpenData #30dayMapChallenge</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/16/london-01.png" class="lightbox img-fluid figure-img" alt="A map showing the walking routes in London using the 100m² WorldPop 2025 population locations and OS Open Road data. Metro stations are blue diamonds and routes orange lines with width scaled to the aggregated number of people on that route."></p>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/16/london-02.png" class="lightbox img-fluid figure-img" alt="A map showing the walking routes in London using the 100m² WorldPop 2025 population locations and path OSM data. Metro stations are orange diamonds and routes blue lines with width scaled to the aggregated number of people on that route."></p>
+</figure>
+</div>
+</div>
+</div>
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/16/london-03.png" class="lightbox img-fluid figure-img" alt="A map showing the walking routes in London using the 100m² WorldPop 2025 population locations with both Open Road and OSM data. Metro stations are red diamonds, Open Road route line in orange and OSM line in blue with width scaled to the aggregated number of people on that route."></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="light-dark" class="level3">
+<h3 class="anchored" data-anchor-id="light-dark"><a href="https://fosstodon.org/@wnd/117631718045929937">2025-11-17 “Light &amp; dark”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the seventeenth #30MapsInAMonth the theme is light and dark and for this here is a Digital Elevation Model (DEM) map of Berlin where rather than a global scale, the elevation raster tiles are scaled independently in #QGIS. Data is with thanks to <a href="https://www.berlin.de/sen/stadt/stadtdaten/geodaten-berlin/">Geoportal Berlin</a>.</p>
+<p>#elevation #Berlin #OpenData #30dayMapChallenge</p>
+</div>
+</div>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/17/Berlin-03.png" class="lightbox img-fluid figure-img" style="width:80.0%" alt="A map of Berlin as a series of 297 grey-scale raster tiles where the black indicates the lowest and white the highest point. The tiles are individually rather than globally scaled."></p>
+</figure>
+</div>
+</section>
+<section id="null" class="level3">
+<h3 class="anchored" data-anchor-id="null"><a href="https://fosstodon.org/deck/@wnd/117638283065984685">2026-11-18 “NULL”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the eighteenth #30MapsInAMonth for the theme of #NULL is a view of global population centred on NULL Island (https://en.wikipedia.org/wiki/Null_Island),</p>
+<p>Using a Tobler area weighted interperpolation on the h3geo (https://h3geo.org/) grid at resolution 03 as scaled population centres, the WorldPop global 1km² population count distribution are shown as orange circles, with circle area scaled by population count and the map centred on the longitude and latitude (0.0, 0.0). As a typical way to handle NULL values is to set them to 0.0.</p>
+<p>Due to the data size, this uses a bespoke interpolation implementation.</p>
+<p>#Population #30DayMapChallenge</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 100.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/18/31S-NULL.png" class="lightbox img-fluid figure-img" alt="WorldPop global 1km² population count distribution as orange circles aggregated into h3 hexagons resolution 03 centred on the longitude and latitude (0.0, 0.0). The circle area is scaled by population count."></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="senses-smell" class="level3">
+<h3 class="anchored" data-anchor-id="senses-smell"><a href="https://fosstodon.org/@wnd/117642396572603559">2025-11-19 “Senses: Smell”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the nineteenth #30MapsInAMonth, today’s theme is smell. Here is an animation using <a href="https://eu-space.europa.eu/copernicus-atmosphere">Copernicus Atmosphere Monitoring Service (CAMS)</a> data showing the impact of wildfire in late Spring in Europe 2026 as burning is for me one of the most evocative odours.</p>
+<p>The animation shows particulates density with dark purple as lowest and yellow highest, resulting from European wildfire events 2026-06-01 to 2026-06-31.</p>
+<p>#Europe #WildFire #30dayMapChallenge</p>
+</div>
+</div>
+</div>
+<div id="fig-wild-fire" class="quarto-figure quarto-figure-center anchored">
+<figure class="figure">
+<div class="quarto-video"><video id="video_shortcode_videojs_video1" width="720" height="405" class="video-js vjs-default-skin " controls="" preload="auto" data-setup="{}" title="European Wildfire 2026-06-01/2026-06-30"><source src="30-day-02/19/wild-fire-03.mp4"></video></div>
+<figcaption class="figure-caption">Figure&nbsp;1: European Wild Fire 2026-06</figcaption>
+</figure>
+</div>
+</section>
+<section id="hexagons" class="level3">
+<h3 class="anchored" data-anchor-id="hexagons"><a href="https://fosstodon.org/@wnd/117648633557576003">2026-11-20 “Hexagons”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the twentieth #30MapsInAMonth are four global EPSG:8857 equal area projection maps made with <a href="https://hub.worldpop.org/project/categories?id=3">#WorldPop</a> 1km² population data for 2025 aggregated by applying a <a href="https://pysal.org/tobler/stable/">Tobler</a> area weighted interperpolation on <a href="https://h3geo.org/">h3</a> (mostly) hexagons at resolution 00 to 03. Due to the data size, this uses a bespoke interpolation implementation.</p>
+<p>#population #hexagons #30dayMapChallenge</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/20/h3-00.png" class="lightbox img-fluid figure-img" alt="WorldPop global population density scaled in shades of orange aggregated into h3 hexagons resolustion 00"></p>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/20/h3-01.png" class="lightbox img-fluid figure-img" alt="WorldPop global population density scaled in shades of orange aggregated into h3 hexagons resolustion 01"></p>
+</figure>
+</div>
+</div>
+</div>
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/20/h3-02.png" class="lightbox img-fluid figure-img" alt="WorldPop global population density scaled in shades of orange aggregated into h3 hexagons resolustion 02"></p>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/20/h3-03.png" class="lightbox img-fluid figure-img" alt="WorldPop global population density scaled in shades of orange aggregated into h3 hexagons resolustion 03"></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="openstreetmap" class="level3">
+<h3 class="anchored" data-anchor-id="openstreetmap"><a href="https://fosstodon.org/@wnd/117653912741069780">2025-11-21 “OpenStreetMap”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the twenty first #30MapsInAMonth are two maps showing an EPSG:8857 equal area world map projection maps using <a href="https://www.openstreetmap.org">OpenStreetMap</a> data and tags. The first shows the high and conventional speed global rail network, and the second the status of electrification.</p>
+<p>#Electrification #HighSpeedRail #WorldMap #OpenData #30dayMapChallenge</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<p><img src="30-day-02/21/world-hs-track-00.png" class="lightbox img-fluid" alt="A map showing the global heavy rail network model as lines. Orange indicates conventional speed network, red high-speed network."></p>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<p><img src="30-day-02/21/world-fizzy-track-00.png" class="lightbox img-fluid" alt="A map showing the global heavy rail network model as lines. Black show no electrification, red 25kV AC Overhead Line Electrification (OLE) and green third/fourth rail DC electrification."></p>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="week-4" class="level2">
+<h2 class="anchored" data-anchor-id="week-4">Week 4</h2>
+<section id="plantro-to-the-outro" class="level3">
+<h3 class="anchored" data-anchor-id="plantro-to-the-outro">Plantro to the Outro</h3>
+<p>The end is nigh and there is a happy thought about a feeling but no less thought about what to dra on the last day.</p>
+</section>
+<section id="projections" class="level3">
+<h3 class="anchored" data-anchor-id="projections"><a href="https://fosstodon.org/@wnd/117659782841369438">2026-11-22 “Projections”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the twenty second #30MapsInAMonth are a set of maps showing different projections. The first set are “standard” projections consisting of a. Equal Earth (EPSG:8857), b. World Geodetic System (WGS) 84 (EPSG:4326), c.&nbsp;World Plate Carée (ESRI:54001), and d.&nbsp;World Craster Parabolic (ESRI:540046).</p>
+<p>The points are aggregated 2025 <a href="https://hub.worldpop.org/project/categories?id=3">#WorldPop</a> 1km² aggregated data on a h3 (https://h3geo.org/) resolution 03 grid.</p>
+<p>1/3</p>
+<p>#Population #OpenData #30dayMapChallenge #CRSProjection</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/22/standard/equal-area.png" class="lightbox img-fluid figure-img" alt="A map showing global population as orange centroid points aggregated on a hexagonal grid using an Equal Earth (EPSG:8857) projection. The centroid point area is proportional to population count."></p>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/22/standard/WGS84.png" class="lightbox img-fluid figure-img" alt="A map showing global population as orange centroid points aggregated on a hexagonal grid using a WGS84 (EPSG:4326) projection. The centroid area is proportional to population count."></p>
+</figure>
+</div>
+</div>
+</div>
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/22/standard/plate-carrée.png" class="lightbox img-fluid figure-img" alt="A map showing global population as orange centroid points aggregated on a hexagonal grid using a World Plate Carée (ESRI:54001) projection. The centroid area is proportional to population count."></p>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/22/standard/craster-parabolic.png" class="lightbox img-fluid figure-img" alt="A map showing global population as orange centroid points aggregated on a hexagonal grid using a World Craster Parabolic (ESRI:540046) projection. The centroid area is proportional to population count."></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the second set are more “exotic” projections where the projection with a different perspective a. North and South pole disk, b. two disk projections at 90° and 270° (ESRI:102498), and c.&nbsp;a projection centred on the Pacific Ocean (ESRI:54053).</p>
+<p>The points are aggregated 2025 <a href="https://hub.worldpop.org/project/categories?id=3">#WorldPop</a> 1km² aggregated data on a h3 (https://h3geo.org/) resolution 03 grid.</p>
+<p>2/3</p>
+<p>#Population #OpenData #30dayMapChallenge #CRSProjection</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 100.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/22/exotic/world-poles-01.png" class="lightbox img-fluid figure-img" alt="Two maps showing global population as orange centroid points aggregated on a hexagonal grid using a North pole and South pole disk projection. The centroid area is proportional to population count."></p>
+</figure>
+</div>
+</div>
+</div>
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 100.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/22/exotic/circle-04.png" class="lightbox img-fluid figure-img" alt="Two maps showing global population as orange centroid points aggregated on a hexagonal grid using a disk projection at 90° and 270° (ESRI:102498). The centroid area is proportional to population count."></p>
+</figure>
+</div>
+</div>
+</div>
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 100.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/22/exotic/world-pacific-01.png" class="lightbox img-fluid figure-img" alt="A map showing global population as orange centroid points aggregated on a hexagonal grid using a projection centred on the Pacific Ocean (ESRI:540046). The centroid area is proportional to population count."></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>The third set of projections are world maps using country specific projections: a. UK Ordnance Survey (EPSG:27700), b. New Zealand (EPSG:27200).</p>
+<p>The points are aggregated 2025 <a href="https://hub.worldpop.org/project/categories?id=3">#WorldPop</a> 1km² aggregated data on a h3 (https://h3geo.org/) resolution 03 grid.</p>
+<p>3/3</p>
+<p>#Population #OpenData #30dayMapChallenge #CRSProjection</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/22/overscale/ordnance-survey.png" class="lightbox img-fluid figure-img" alt="A map showing global population as orange centroid points aggregated on a hexagonal grid using a Ordnance Survey GB36 projection (EPSG:27700). The centroid area is proportional to population count."></p>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/22/overscale/new-zealand.png" class="lightbox img-fluid figure-img" alt="A map showing global population as orange centroid points aggregated on a hexagonal grid using a New Zealand projection (EPSG:27200). The centroid area is proportional to population count."></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="senses-taste" class="level3">
+<h3 class="anchored" data-anchor-id="senses-taste"><a href="https://fosstodon.org/@wnd/117665657252697777">2026-11-23 “Senses: Taste”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the twenty third #30MapsInAMonth as the theme is taste, my thought was to map something salty. So here is an animation using <a href="https://marine.copernicus.eu">Copernicus Marine Service</a> date showing the change in salinity of the Baltic Sea between the Summer Solstice in 2025 and 2026 (2025-06-21/2026-06-22).</p>
+<p>#Marine #Baltic #30dayMapChallenge</p>
+</div>
+</div>
+</div>
+<div id="fig-salt-water" class="quarto-figure quarto-figure-center anchored">
+<figure class="figure">
+<div class="quarto-video"><video id="video_shortcode_videojs_video2" width="801%" height="630%" class="video-js vjs-default-skin " controls="" preload="auto" data-setup="{}" title="Baltic Salinity 2025-06-21/2026-06-22"><source src="./30-day-02/23/salt-water-02.mp4"></video></div>
+<figcaption class="figure-caption">Figure&nbsp;2: An Animation Showing the salinity of the Baltic Sea 2025-06-22/2026-06-21</figcaption>
+</figure>
+</div>
+</section>
+<section id="network" class="level3">
+<h3 class="anchored" data-anchor-id="network"><a href="https://fosstodon.org/@wnd/117670811750033405">2026-11-24 “Network”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the twenty fourth #30MapsInAMonth the theme is network, so here is a map that shows a population watershed map for South Yorkshire with walking distance to rail and metro station and stops over the <a href="https://www.networkrail.co.uk/who-we-are/transparency-and-ethics/transparency/open-data-feeds/">Network Rail</a> heavy-rail centre-line track model from the <a href="https://raildata.org.uk">Rail Data Marketplace (RDM)</a>.</p>
+<p>This uses the <a href="https://human-settlement.emergency.copernicus.eu/ghs_ucdb_2024.php">Copernicus GHSL UCDB boundaries</a>, <a href="https://beta-naptan.dft.gov.uk/">NaPTAN</a> public-transport access points, population data from the <a href="https://hub.worldpop.org/project/categories?id=3">WorldPop</a> 100m² dataset, and highway, road and path data for routing, scaled to show the number of people who might take that path.</p>
+<p>#Passenger #Metro #ShortestTravel #Station #30dayMapChallenge</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 100.0%;justify-content: center;">
+<pre><code>![](./30-day-02/24/sheffield-03.png){fig-align=center width=80% fig-alt="A map showing the walking routes in South Yorkshire using the 100m² WorldPop 2025 population locations and OS Open Road data. Metro and rail stations and stops are blue diamonds, walking routes orange lines with width scaled to the aggregated number of people on that route, and dark-blue lines are heavy-rail track." .lightbox}</code></pre>
+</div>
+</div>
+</div>
+</section>
+<section id="is-this-a-map" class="level3">
+<h3 class="anchored" data-anchor-id="is-this-a-map"><a href="https://fosstodon.org/@wnd/117676198788353440">2026-11-25 “Is this a map?”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the twentieth-fifth #30MapsInAMonth the challenge is “is this a map?” which asks when does something stop being a map and become something else. This might be a Digital Elevation Model of the hills in Southern Pennines, or is it?</p>
+<p>#30dayMapChallenge</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 100.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-right">
+<figure class="figure">
+<p><img src="30-day-02/25/EN-DEM-02.png" class="lightbox img-fluid figure-img" alt="A Digital Elevation Model (DEM) map with a Viridis colour scale indicating height with purple lowest and yellow highest points that overlay black 50m gradient contour lines."></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="water" class="level3">
+<h3 class="anchored" data-anchor-id="water"><a href="https://fosstodon.org/@wnd/117683470969060467">2026-11-26 “Water”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>As the twenty sixth #30MapsInAMonth the topic is #water, here is an animation showing June 2025 to 2026 global surface-water plankton-density using <a href="https://marine.copernicus.eu">Copernicus Marine service</a> data.</p>
+<p>#marine #30dayMapChallenge</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 100.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/26/ocean-plankton-2025.gif" class="lightbox img-fluid figure-img" alt="An animation centred on the Pacific Ocean showing the variation in global surface-water plankton-density. Where yellow is lowest and dark purple highest density, the black-lines show plankton-density contours."></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="new-tool" class="level3">
+<h3 class="anchored" data-anchor-id="new-tool"><a href="https://fosstodon.org/@wnd/117688597547016410">2026-11-27 “New tool”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the twenty seventh #30MapsInAMonth here is a new tool. In the spirit of trying something new, this is where I got to with <a href="https://github.com/domlysz/BlenderGIS">Blender</a>. More a work in progress.</p>
+<p>#NewTool #30dayMapChallenge</p>
+</div>
+</div>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/27/Berlin-05.png" class="lightbox img-fluid figure-img" style="width:80.0%" alt="A Digital Elevation Model (DEM) 3D model of central Berlin. Buildings are shown as grey polyhedra, and roads and metro paths as orange lines."></p>
+</figure>
+</div>
+</section>
+<section id="sense-feeling" class="level3">
+<h3 class="anchored" data-anchor-id="sense-feeling"><a href="https://fosstodon.org/@wnd/117693786502742300">2026-11-28 “Sense: Feeling”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the twenty eighth #30MapsInAMonth as the theme is a map of feelings, here is a map of “urban happiness”. Or at least a summed rank of three factors the Happy City Index (https://happy-city-index.com/) link to happiness (air-quality PM2.5 concentration, life expectancy at birth, and green-space per capita). Based on the Global Human Settlement Layer (GHSL) (https://human-settlement.emergency.copernicus.eu/ghs_ucdb_2024.php) database. The visualisation then shows summed rank.</p>
+<p>As the visualisation is fairly meaningless, there is an interactive version here https://anisotropi4.github.io/28/.</p>
+<p>#feeling #happiness #OpenData #30dayMapChallenge</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 100.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/28/happiness-01.png" class="lightbox img-fluid figure-img" alt="A global map showing urban centres coloured according to the summed rank based on the GHSL air quality, longevity and green-space measurements. The scale is arbitrary and is where yellow is 'happiest' and dark purple 'least happy'."></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="raster" class="level3">
+<h3 class="anchored" data-anchor-id="raster"><a href="https://fosstodon.org/@wnd/117699682177509979">2026-11-29 “Raster”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the twenty ninth #30MapsInAMonth the theme is about using raster data. So here is a Digital Elevation Model (DEM) visualisation with a difference. Here are the heights of the trees in Berlin using the open <a href="https://daten.berlin.de/datensaetze/vegetationshohen-2020-umweltatlas-b3a1d6a1">vegetation height dataset</a>.</p>
+<p>#Raster #Bäumen #Berlin #OpenData #30dayMapChallenge</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 100.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/29/Berlin-03.png" class="lightbox img-fluid figure-img" alt="A map of Berlin with roads and rivers in white and vegetation colored according to height. From dark purple for the lowest ground cover to yellow for areas with the tallest trees."></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="pen-paper" class="level3">
+<h3 class="anchored" data-anchor-id="pen-paper"><a href="https://fosstodon.org/@wnd/117707149730748646">2025-11-30 “Pen &amp; paper”</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For the thirtieth* #30MapsInAMonth the theme is “hand-drawn”, so here is a map drawn on a paper-bag showing my route home from the railway station, home on the bus, with walking to the bus-stop and then home.</p>
+<p>* and final</p>
+<p>#30dayMapChallenge #PublicTransport #intermodal</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 100.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/30/bus-home-04.png" class="lightbox img-fluid figure-img" alt="A picture of a yellow and white striped paper bag with a schematic map of the walking and bus route from railway station (shown as a black rectangle) to home shown as a black ink line. Bus stops are shown as circles."></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="schlusssatz" class="level3">
+<h3 class="anchored" data-anchor-id="schlusssatz"><a href="https://fosstodon.org/@wnd/117713032221675297">Schlusssatz</a></h3>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>For those interested in such things, #30DayOfMaps is over. My limited contribution was brought to you by plankton, wildfire and a theoretical global high-speed railway network.</p>
+<p>I will post a retrospective shortly here, with open data sources and when upon the weird is with me code.</p>
+<p>As a retrospective here are <a href="https://anisotropi4.github.io/shed/30daymapchallenge.html">last years efforts</a>.</p>
+</div>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 100.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="30-day-02/image/the-end.jpg" class="lightbox img-fluid figure-img" alt="The words 'That's all Folks!' and concentric red circles in a bullseye pattern. The sans serif font  accompanied the end of Waner Looney Tunes cartoons."></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="how-it-ends" class="level2">
+<h2 class="anchored" data-anchor-id="how-it-ends"><a href="">How It Ends</a></h2>
+<p>This has been work and again took up more time than it should have but with planning it was a lot more sane. I also did some interesting stuff, I have found a way to do multi-layer interactive maps using <a href="https://developmentseed.org/lonboard/latest/">lonboard</a>. It was a scale up, with some global-maps, <a href="https://h3geo.org/">h3</a> and <a href="https://a5geo.org/">a5</a>, more <a href="https://human-settlement.emergency.copernicus.eu/">Coopernicus</a>, <a href="https://hub.worldpop.org/">WorldPop</a> and lots more #Berlin.</p>
+<p>Making things that are nice to look at, learning new stuff, and the general interaction and feedback makes it worth it though.</p>
+<p>TL;DR some people still liked it and I learnt some stuff. Maybe that’s enough.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button', {
+    text: function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+  });
+  clipboard.on('success', function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  });
+  function tippyHover(el, contentFn) {
+    const config = {
+      allowHTML: true,
+      content: contentFn,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start'
+    };
+    window.tippy(el, config); 
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+});
+</script>
+</div> <!-- /content -->
+<script>videojs(video_shortcode_videojs_video1);</script>
+<script>videojs(video_shortcode_videojs_video2);</script>
+
+
+
+</body></html>
