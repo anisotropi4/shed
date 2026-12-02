@@ -1,0 +1,586 @@
+---
+title: "30 Day Map Challenge 02"
+toc: true
+execute:
+  cache: true
+  message: false
+  warning: false
+  eval: false
+editor:
+  markdown:
+    wrap: 80
+format:
+  html:
+    code-overflow: wrap
+    citations-hover: false
+    footnotes-hover: false
+    crossrefs-hover: false
+---
+
+## It Starts
+
+This a summary of my 30 Day Map Challenge 2026. Unlike last year, in a more considered moment on the 10^th^ October 2026 I remembered that there would be a challenge again this year and thought it was time to make a few maps again. Three weeks ahead of time, I started this and draft and update with the associated social-media [fosstodon](https://fosstodon.org/deck/@wnd) toots.
+
+### Reference and License
+
+This is published under [CC BY 4.0 Attribution](https://creativecommons.org/licenses/by/4.0/deed.en) and details about the [licenses and open data used](https://anisotropi4.github.io/shed/opendata.html). 
+
+## Week 1
+
+### 2026-11-01 Plantro to the Intro
+
+This year my motivatation is a clearer. Last year was a stretch last year, in part as I started in media res. This year I have plan and now see it as externalized expression of a midlife crisis. Some people break-things up, buy a daft car or take to wearing Lederhosen, I will spend a month drawing maps. I must have seem someone toot or post about the #30DayMapChallenge2025 last year, this year it is going to be prepared for.
+
+### [2026-11-01 "Points"](https://fosstodon.org/@wnd/117541095399297863)
+
+::: {.callout-note appearance="minimal"}
+The first #30MapsInAMonth begins with an EPSG:8857 equal area world map projection maps using [#WorldPop](https://hub.worldpop.org/project/categories?id=3) 1km² population data for 2025 aggregated by applying a [Tobler](https://pysal.org/tobler/stable/) area weighted interperpolation to the [h3geo](https://h3geo.org/) at resolution 02 and 03. Due to the data size, this uses a bespoke interpolation implementation.
+
+#30DayMapChallenge #Population #Tobler
+:::
+
+::: {layout-ncol=2}
+![](30-day-02/01/world-h3-02.png){fig-alt="A world map using the EPSG:8857 equal area projection showing interperpolated population centres with diameter proportional to population count on a h3 resolution 02 hexagon grid." .lightbox}
+
+![](30-day-02/01/world-h3-03.png){fig-alt="A world map using the EPSG:8857 equal area projection showing interperpolated population centres with diameter proportional to population count on a h3 resolution 03 hexagon grid." .lightbox}
+
+:::
+
+### [2026-11-02 "Lines"](https://fosstodon.org/@wnd/117545822650724912)
+
+::: {.callout-note appearance="minimal"}
+For the second #30MapsInAMonth the theme is lines, so here are two maps using [TopoJSON](https://pypi.org/project/topojson/) simplification to maps that show the global heavy-rail network track-model. This uses [OpenStreetMap](https://www.openstreetmap.org/copyright) track and meta data.
+
+#rail #network #30DayMapChallenge #HighSpeed #ElectrifyAllThings
+:::
+
+::: {layout-ncol=2}
+![](30-day-02/02/world-topo-hs-215.4.png){fig-alt="A map showing the global heavy rail network model as lines. Orange indicates conventional speed network, red high-speed network" .lightbox}
+
+![](30-day-02/02/world-topo-fizzy-215.4.png){fig-alt="A map showing the global heavy rail network model as lines. Black indicates diesel, red 25kV AC Overhead Line Electrification (OLE) and green third/fourth rail DC electrification" .lightbox}
+:::
+
+### [2026-11-02 Outro to the Plantro]()
+
+As with last year:
+
+::: {.callout-note appearance="minimal"}
+I'm never sure about this, but when I decided to prepare for the #30DayMapChallenge by looking at things I have mapped over the last year, my conclusion is I suffer from a rather myopic approach to the topics I visualise...#rail #transport #infrastructure #population #Europe...I hope to go a little more global this year...
+:::
+
+### [2026-11-03 "Polygons"](https://fosstodon.org/@wnd/117551645770908682)
+
+::: {.callout-note appearance="minimal"}
+For the third #30MapsInAMonth the theme is polygons, so here are four global EPSG:8857 equal area projection maps made with [#WorldPop](https://hub.worldpop.org/project/categories?id=3) 1km² population data for 2025 aggregated by applying a [Tobler](https://pysal.org/tobler/stable/) area weighted interperpolation on [A5](https://a5-geo.org/) pentagons at resolution 02 to 05. Due to the data size, this uses a bespoke interpolation implementation.
+
+
+#world #population #30DayMapChallenge
+:::
+
+::: {layout-ncol=2}
+![](30-day-02/03/a5-02.png){fig-align="center" width=90% fig-alt="A global population map projection on a A5 coarse resolution pentagon grid showing interperpolated population count in orange with colour intensity proportional to population count." .lightbox}
+
+![](30-day-02/03/a5-03.png){fig-align="center" width=90% fig-alt="A global population map projection on a intermediate coarse A5 resolution pentagon grid showing interperpolated population count in orange with colour intensity proportional to population count." .lightbox}
+
+![](30-day-02/03/a5-04.png){fig-align="center" width=90% fig-alt="A global population map projection on a A5 medium resolution pentagon grid showing interperpolated population count in orange with colour intensity proportional to population count." .lightbox}
+
+![](30-day-02/03/a5-05.png){fig-align="center" width=90% fig-alt="A global population map projection on a A5 finer resolution pentagon grid showing interperpolated population count in orange with colour intensity proportional to population count." .lightbox}
+:::
+
+### [2026-11-04 "Clusters"](https://fosstodon.org/@wnd/117557194991923783)
+
+::: {.callout-note appearance="minimal"}
+For the fourth #30MapsInAMonth is about clusters so here is a map of concentric circles up to 4km diameter centred on railway station locations in the GB timetable* also based on population density using [#WorldPop](https://hub.worldpop.org/project/categories?id=3) 100m² population data for 2025. The colour density is proportional the logarithmic to the aggregated population density for that circle. 
+
+\* that is with planned stop at a location with a three letter CRS code in the Common Interface File (CIF) from the [Rail Data Marketplace (RDM)](https://raildata.org.uk). 
+
+#rail #cluster #hinterland #station #30DayMapChallenge
+:::
+
+![](30-day-02/04/CRS-circle-01.png){fig-align=center width=50% fig-align=center width=80% fig-alt="A map showing orange filled concentric circles centred on locations in the British rail timetable. The colour is a logarithmic scale related to the aggregated population count within a given circle." .lightbox}
+
+### [2025-11-05 "Senses: Sight"](https://fosstodon.org/@wnd/117560636424956209)
+
+::: {.callout-note appearance="minimal"}
+For the fifth #30MapsInAMonth as the theme is sight, here is a #viewshed from an historical #BearPit showing the limits of vision. The images then consist of a panoramic view of limited sight line from the pit, then represented as monochrome and inverse. The final image is of the #SteelBear at the bottom of the pit.
+
+(This is a wee bit early as I'm traveling tomorrow.)
+
+#30DayMapChallenge
+:::
+
+::: {layer-ncol=1}
+![](30-day-02/05/bear-surround-03.jpg){fig-align=center fig-alt="A monochromatic, panoramic picture from the bottom of a bearpit showing the sightline conisting of the wall, railings, surrrounding vegetation and sky." .lightbox}
+
+![](30-day-02/05/bear-surround-02.jpg){fig-align=center fig-alt="An inverse-monochromatic, panoramic picture from the bottom of a bearpit showing the sightline conisting of the wall, railings, surrrounding vegetation and sky." .lightbox}
+
+![](30-day-02/05/bear-surround-01.jpg){fig-align=center fig-alt="A panoramic picture from the bottom of a bearpit showing the sightline conisting of the wall, railings, surrrounding vegetation and sky." .lightbox}
+
+![](30-day-02/05/bear-02.jpg){fig-align=center fig-alt="A panoramic view of a steel bear in a bearpit." .lightbox}
+:::
+
+### [2026-11-06 "Vintage"](https://fosstodon.org/@wnd/117566269048208009)
+
+::: {.callout-note appearance="minimal"}
+For the sixth #30MapsInAMonth is a "vintage" map showing the aggregated rail passenger flow for the aggregated origin-destination flow for 2024-25 from the [RailDataMarketplace](raildata.org.uk) in the style of The Reshaping of the British Railways Report from 1963, also know as the [Beeching Axe](https://en.wikipedia.org/wiki/Beeching_cuts). More detail about the project and data aggregation [is available here](https://github.com/anisotropi4/kingfisher#kingfisher). 
+
+(A bit early as I'm traveling again tomorrow.)
+
+#population #Beeching #30DayMapChallenge #OpenData #RDM
+:::
+
+![](30-day-02/06/j2-beeching-04.png){fig-align=center width=50% fig-align=center fig-alt="A black and white map of Britain showing aggregated passenger traffic with line width scaled by weekly passenger count" .lightbox}
+
+### [2026-11-07 "10 Minute Map"](https://fosstodon.org/@wnd/117574968074908918)
+
+::: {.callout-note appearance="minimal"}
+For the seventh #30MapsInAMonth is a 10 minute map using Linien VVS public transport network for the city of Stüttgart overlayed on a Digital Elevation Model (DEM). 
+
+I don't know if it is right or makes sense but 10 minutes isn't that long.
+
+#rail #PublicTransport #elevation #services #OpenData
+:::
+
+::: {layout-ncol=1}
+
+![](30-day-02/07/stuttgart-01.png){fig-align=center width=80% fig-alt="Here is a map showing the public transport network as lines with colour indicating the different services overlay on  a contour map showing height contours at 50m intervals. " .lightbox}
+:::
+
+
+## Week 2
+
+### In Media Res
+
+After a week, having prepared for this it feel that, this is less painful than last year. Yet pride cometh before a fall.
+
+### [2026-11-08 "Utopia"](https://fosstodon.org/@wnd/117581429683597866)
+
+::: {.callout-note appearance="minimal"}
+For the eighth #30MapsInAMonth maps is a utopian view of a global railway with two EPSG:8857 equal area projection maps showing idealized conventional and high-speed rail networks based on population global density distribution using [WorldPop](https://hub.worldpop.org/project/categories?id=3) 1km² populations dataset aggregated onto different scale [a5 pentagons](https://a5geo.org). The choice of pentagon scale is arbitrary.
+
+Background to this is in my talk at [@FOSS4G:UK 2026-10-13](https://talks.osgeo.org/foss4g-uk-2026/talk/MLXEFE/).
+
+#rail #InternationTravel #OpenData #30dayMapChallenge
+:::
+
+::: {layout-ncol=2}
+![](30-day-02/08/world-a5-utopia-03.png){fig-align=center width=80% fig-alt="A map showing a theoretical global traffic network based on Delanay grid of urban population centres at A5 pentagons at 03 scale in grey. The route choice is made using weighted edges using a gravity model and simplified using a minimum-spanning tree network. Orange lines denote conventional rail and red proposed high-speed lines." .lightbox}
+
+![](30-day-02/08/world-a5-utopia-04.png){fig-align=center width=80% fig-alt="A map showing a theoretical global traffic network based on Delanay grid of urban population centres at A5 pentagons at 04 scale in grey. The route choice is made using weighted edges using a gravity model and simplified using a minimum-spanning tree network. Orange lines denote conventional rail and red proposed high-speed lines." .lightbox}
+:::
+
+### [2026-11-09 "Urban-rural"](https://fosstodon.org/@wnd/117588178613218661)
+
+::: {.callout-note appearance="minimal"}
+For the ninth #30MapsInAMonth is a short one of the theme of rural/urban with  EPSG:8857 equal area world map projection maps showing the global population density based on the using [#WorldPop](https://hub.worldpop.org/project/categories?id=3) 1km² population data but with areas classified under the [Copernicus Global Human Settlement Layer (#GHSL)](https://human-settlement.emergency.copernicus.eu/download.php?ds=ucdb) as urban removed. It is probably better viewed magnified and could be argued that this is more Rural-urban.
+
+#urban #rural #population #OpenData #30dayMapChallenge
+:::
+
+![](30-day-02/09/world-03.png){fig-align=center width=80% fig-alt="A global map showing population distribution in orange with colour scaled logarithmically and urban centres classified under GHSL removed." .lightbox}
+
+### [2026-11-10 "Prompting only"](https://fosstodon.org/@wnd/117591000155646984)
+
+::: {.callout-note appearance="minimal"}
+The tenth #30MapsInAMonth is about AI prompting. I tried this and feel ick for having tried this. I don't how many tokens were burnt, as I used a free access tier #Gemini. First image I asked for a travel route from Longsight in Manchester to Netheredge in Sheffield, and a watershed map of Sheffield in the style of the Aphex Twins Collapse EP cover. These were the least worst out of 10.
+
+Groveling apologies to [Peter Saville](https://www.moma.org/artists/39654-peter-saville) and others at Faç, and the [Collapse EP graphic designer](https://bleep.com/release/106868-aphex-twin-collapse-ep). Of which these are a poor imitation.
+
+#AI #prompt #30dayMapChallenge
+:::
+
+::: {layout-ncol=2}
+
+![](30-day-02/10/Gemini_Generated_Image_Hacienda_Bus.jpg){fig-align=center width=80% fig-alt="A visualisation showing the public transport services for a journey from Longsight, Manchester to Netheredge, Sheffield as a nightclub flyer Haçienda rendered by Google Gemini." .lightbox}
+
+![](30-day-02/10/Gemini_Generated_Image_watershed.jpg){fig-align=center width=80% fig-alt="A visualisation showing river watershed for Sheffield in the style of the Collapse EP cover rendered by Google Gemini." .lightbox}
+
+:::
+
+
+### [2026-11-11 "Senses: Sound"](https://fosstodon.org/@wnd/117599576864076039)
+
+::: {.callout-note appearance="minimal"}
+The eleventh #30MapsInAMonth is about sound. As #rail transport, especially #freight, here are three visualisations showing measured noise levels in Nordrhein-Westfalen, around Berlin Hbf, Köln and Hamburg.
+
+Using the [DBInfraGO Lärm an Schienenwegen](https://mobilithek.info/offers/922109165921083392) dataset.
+
+#OpenData #30dayMapChallenge #sound #DBInfraGo
+:::
+
+::: {layout-ncol=2}
+![](30-day-02/11/NRWf-01.png){fig-align=center width=80% fig-alt="A visualisation showing rail related noise in red in Nordrhein-Westfahlen. Colour increased with sound intensity." .lightbox}
+
+![](30-day-02/11/Berlin-01.png){fig-align=center width=80% fig-alt="A visualisation showing rail related noise in red around Berlin Hbf. Colour increased with sound intensity." .lightbox}
+
+![](30-day-02/11/Köln-01.png){fig-align=center width=80% fig-alt="A visualisation showing rail related noise in red around Köln. Colour increased with sound intensity." .lightbox}
+
+![](30-day-02/11/Hamburg-01.png){fig-align=center width=80% fig-alt="A visualisation showing rail related noise in red around Hamburg. Colour increased with sound intensity." .lightbox}
+
+:::
+
+### [2026-11-12 "Power "](https://fosstodon.org/@wnd/117603224310700501)
+
+::: {.callout-note appearance="minimal"}
+For the twelfth #30MapsInAMonth today's theme is power, so here are two maps using [OpenStreetMap](https://openstreetmap.org) metadate to show the electrical power-grid, and renewable power generation and storage.
+
+#OpenData #30dayMapChallenge #electricity #PowerNetwork #renewable
+:::
+
+::: {layout-ncol=2}
+![](30-day-02/12/world-sparkle-01.png){fig-align=center width=80% fig-alt="A map the global electrical power network with colour indicating increasing voltage from purple to yellow." .lightbox}
+
+![](30-day-02/12/world-sparkle-02.png){fig-align=center width=80% fig-alt="A map of global electrical renewable power generation with purple squares showing wind-turbines, green diamonds photovoltaic solar-generation, and green circles battery-storage." .lightbox}
+:::
+
+### [2026-11-13 "Interactions"](https://fosstodon.org/@wnd/117610871122167158)
+
+::: {.callout-note appearance="minimal"}
+For the thirteenth #30MapsInAMonth is an interactive utopian view of a global railway with EPSG:8857 equal area projection maps showing [idealized conventional (in orange) and high-speed rail (in red) networks](https://anisotropi4.github.io/13/) based on population global density distribution using [WorldPop](https://hub.worldpop.org/project/categories?id=3) 1km² populations dataset aggregated an 04 scale [a5 pentagons](https://a5geo.org). With urban-centre points over 500k based on the Copernicus [Global Human Settlement Layer (GHS) Urban Centre Database](https://human-settlement.emergency.copernicus.eu/ghs_ucdb_2024.php).
+
+#rail #InternationTravel #OpenData #30dayMapChallenge
+:::
+
+### [2026-11-14 "Borgesian map "](https://fosstodon.org/@wnd/117614833407009021)
+
+::: {.callout-note appearance="minimal"}
+For the fourteenth #30MapsInAMonth the theme is a Borgesian map. Here is a map of my front room carpet at an approximate 1:1 scale. This is based on the idea that a fictional map could show "the scale of a mile to the mile." For completeness, I should print this out and share a scan of the printout. Although we are not entering in the the realms of conceptual art, rather than a two-dimension graphical representation of the world.
+
+#30dayMapChallenge #Kunst #Borges
+:::
+
+![](30-day-02/14/carpet-map-04.jpg){fig-align=center fig-alt="A picture showing a monochrome render of the rectangular woven patterns on the carpet in my front room." .lightbox}
+
+## Week 3
+
+### Zeno all the way down
+
+This is half-way point, 15-days left and one* map where I had no idea. But that is a whole lot better than last year...
+
+\* "Senses: Feeling" is very much WHAT?!?
+
+### [2026-11-15 "Inside Out"](https://fosstodon.org/@wnd/117619842077271595)
+
+::: {.callout-note appearance="minimal"}
+For the fifteenth #30MapsInAMonth the ask is an inside out map, so here is the a segment of the map and a sets of three two-dimensional Fourier transforms of the 1:1 Borgesian map from the previous day.
+
+A Fourier transform is "inside out" as it shows spacial frequency of components in an image. The diffuse ring structure corresponding to the thread pattern in the carpet, and the diagonal lines to the rectangular structure of the carpet pattern.
+
+It's a shame it doesn't look that interesting.
+
+#transformation #Borges #30dayMapChallenge
+:::
+
+::: {layout-ncol=2}
+![](30-day-02/15/carpet-map-05.jpg){fig-align=center fig-alt="A Borgesian \"map\" showing the colour pattern of my front room carpet." .lightbox}
+
+![](30-day-02/15/fft-00.jpg){fig-align=center fig-alt="A Borgesian \"map\" showing the Fourier transform of the red colour elements from the pattern of my front room carpet." .lightbox}
+
+![](30-day-02/15/fft-01.jpg){fig-align=center fig-alt="A Borgesian \"map\" showing the Fourier transform of the green colour elements from the pattern of my front room carpet." .lightbox}
+
+![](30-day-02/15/fft-02.jpg){fig-align=center fig-alt="A Borgesian \"map\" showing the Fourier transform of the blue colour elements from the pattern of my front room carpet." .lightbox}
+:::
+
+### [2026-11-16 "Collaborative map "](https://fosstodon.org/deck/@wnd/117625540858286279)
+
+::: {.callout-note appearance="minimal"}
+For the sixteenth #30MapsInAMonth is a collaborative map. Here are two maps showing the watershed shortest walking route to the urban metro and rail stations in London. This uses the [Copernicus GHSL UCDB boundaries](https://human-settlement.emergency.copernicus.eu/ghs_ucdb_2024.php), [NaPTAN](https://beta-naptan.dft.gov.uk/) public-transport access points, population data from the [WorldPop](https://hub.worldpop.org/project/categories?id=3) 100m² dataset, and highway, road and path data for routing, scaled to show the number of people who might take that path.
+
+The first shows routes based on [Ordnance Survey Open Roads](https://osdatahub.os.uk/data/downloads/open/OpenRoads) and the second [OpenStreetMap](https://openstreetmap.org).
+
+#metro #Passenger #PublicTransport #GreatBritain #OpenData #30dayMapChallenge
+:::
+
+::: {layout-ncol=2}
+![](30-day-02/16/london-01.png){fig-align=center width=80% fig-alt="A map showing the walking routes in London using the 100m² WorldPop 2025 population locations and OS Open Road data. Metro stations are blue diamonds and routes orange lines with width scaled to the aggregated number of people on that route." .lightbox}
+
+![](30-day-02/16/london-02.png){fig-align=center width=80% fig-alt="A map showing the walking routes in London using the 100m² WorldPop 2025 population locations and path OSM data. Metro stations are orange diamonds and routes blue lines with width scaled to the aggregated number of people on that route." .lightbox}
+
+![](30-day-02/16/london-03.png){fig-align=center width=80% fig-alt="A map showing the walking routes in London using the 100m² WorldPop 2025 population locations with both Open Road and OSM data. Metro stations are red diamonds, Open Road route line in orange and OSM line in blue with width scaled to the aggregated number of people on that route." .lightbox}
+:::
+
+### [2025-11-17 "Light & dark"](https://fosstodon.org/@wnd/117631718045929937)
+
+::: {.callout-note appearance="minimal"}
+For the seventeenth #30MapsInAMonth the theme is light and dark and for this here is a Digital Elevation Model (DEM) map of Berlin where rather than a global scale, the elevation raster tiles are scaled independently in #QGIS. Data is with thanks to [Geoportal Berlin](https://www.berlin.de/sen/stadt/stadtdaten/geodaten-berlin/).
+
+#elevation #Berlin #OpenData #30dayMapChallenge
+:::
+
+![](30-day-02/17/Berlin-03.png){fig-align=center width=80% fig-alt="A map of Berlin as a series of 297 grey-scale raster tiles where the black indicates the lowest and white the highest point. The tiles are individually rather than globally scaled." .lightbox}
+
+### [2026-11-18 "NULL"](https://fosstodon.org/deck/@wnd/117638283065984685)
+
+::: {.callout-note appearance="minimal"}
+For the eighteenth #30MapsInAMonth for the theme of #NULL is a view of global population centred on NULL Island (https://en.wikipedia.org/wiki/Null_Island), 
+
+Using a Tobler area weighted interperpolation on the h3geo (https://h3geo.org/) grid at resolution 03 as scaled population centres, the WorldPop global 1km² population count distribution are shown as orange circles, with circle area scaled by population count and the map centred on the longitude and latitude (0.0, 0.0). As a typical way to handle NULL values is to set them to 0.0.
+
+Due to the data size, this uses a bespoke interpolation implementation. 
+
+#Population #30DayMapChallenge
+:::
+
+::: {layout-ncol=1}
+![](30-day-02/18/31S-NULL.png){fig-align=center fig-alt="WorldPop global 1km² population count distribution as orange circles aggregated into h3 hexagons resolution 03 centred on the longitude and latitude (0.0, 0.0). The circle area is scaled by population count." .lightbox}
+:::
+
+### [2025-11-19 "Senses: Smell"](https://fosstodon.org/@wnd/117642396572603559)
+
+::: {.callout-note appearance="minimal"}
+For the nineteenth #30MapsInAMonth, today's theme is smell. Here is an animation using [Copernicus Atmosphere Monitoring Service (CAMS)](https://eu-space.europa.eu/copernicus-atmosphere) data showing the impact of wildfire in late Spring in Europe 2026 as burning is for me one of the most evocative odours.
+
+The animation shows particulates density with dark purple as lowest and yellow highest, resulting from European wildfire events 2026-06-01 to 2026-06-31.
+
+#Europe #WildFire #30dayMapChallenge
+:::
+
+::: {#fig-wild-fire}
+
+
+{{< video 30-day-02/19/wild-fire-03.mp4
+    title="European Wildfire 2026-06-01/2026-06-30"
+    width=720
+    height=405
+    start=0
+    aspect-ratio="7x12">}}
+    
+European Wild Fire 2026-06
+
+:::
+
+### [2026-11-20 "Hexagons"](https://fosstodon.org/@wnd/117648633557576003)
+
+::: {.callout-note appearance="minimal"}
+
+For the twentieth #30MapsInAMonth are four global EPSG:8857 equal area projection maps made with [#WorldPop](https://hub.worldpop.org/project/categories?id=3) 1km² population data for 2025 aggregated by applying a [Tobler](https://pysal.org/tobler/stable/) area weighted interperpolation on [h3](https://h3geo.org/) (mostly) hexagons at resolution 00 to 03. Due to the data size, this uses a bespoke interpolation implementation.
+
+#population #hexagons #30dayMapChallenge
+:::
+
+::: {layout-ncol=2}
+![](30-day-02/20/h3-00.png){fig-align=center fig-alt="WorldPop global population density scaled in shades of orange aggregated into h3 hexagons resolustion 00" .lightbox}
+
+![](30-day-02/20/h3-01.png){fig-align=center fig-alt="WorldPop global population density scaled in shades of orange aggregated into h3 hexagons resolustion 01" .lightbox}
+
+![](30-day-02/20/h3-02.png){fig-align=center fig-alt="WorldPop global population density scaled in shades of orange aggregated into h3 hexagons resolustion 02" .lightbox}
+
+![](30-day-02/20/h3-03.png){fig-align=center fig-alt="WorldPop global population density scaled in shades of orange aggregated into h3 hexagons resolustion 03" .lightbox}
+:::
+
+### [2025-11-21 "OpenStreetMap"](https://fosstodon.org/@wnd/117653912741069780)
+
+::: {.callout-note appearance="minimal"}
+For the twenty first #30MapsInAMonth are two maps showing an EPSG:8857 equal area world map projection maps using [OpenStreetMap](https://www.openstreetmap.org) data and tags. The first shows the high and conventional speed global rail network, and the second the status of electrification.
+
+#Electrification #HighSpeedRail #WorldMap #OpenData #30dayMapChallenge
+:::
+
+::: {layout-ncol=2}
+![](30-day-02/21/world-hs-track-00.png){fig-alt="A map showing the global heavy rail network model as lines. Orange indicates conventional speed network, red high-speed network." .lightbox}
+
+![](30-day-02/21/world-fizzy-track-00.png){fig-alt="A map showing the global heavy rail network model as lines. Black show no electrification, red 25kV AC Overhead Line Electrification (OLE) and green third/fourth rail DC electrification." .lightbox}
+:::
+
+## Week 4
+
+### Plantro to the Outro
+
+The end is nigh and there is a happy thought about a feeling but no less thought about what to dra on the last day.
+
+
+### [2026-11-22 "Projections "](https://fosstodon.org/@wnd/117659782841369438)
+
+::: {.callout-note appearance="minimal"}
+For the twenty second #30MapsInAMonth are a set of maps showing different projections. The first set are "standard" projections consisting of a. Equal Earth (EPSG:8857), b. World Geodetic System (WGS) 84 (EPSG:4326), c. World Plate Carée (ESRI:54001), and d. World Craster Parabolic (ESRI:540046). 
+
+The points are aggregated 2025 [#WorldPop](https://hub.worldpop.org/project/categories?id=3) 1km² aggregated data on a h3 (https://h3geo.org/) resolution 03 grid.
+
+1/3
+
+#Population #OpenData #30dayMapChallenge #CRSProjection
+:::
+
+::: {layout-ncol=2}
+![](30-day-02/22/standard/equal-area.png){fig-align=center width=80% fig-alt="A map showing global population as orange centroid points aggregated on a hexagonal grid using an Equal Earth (EPSG:8857) projection. The centroid point area is proportional to population count." .lightbox}
+
+![](30-day-02/22/standard/WGS84.png){fig-align=center width=80% fig-alt="A map showing global population as orange centroid points aggregated on a hexagonal grid using a WGS84 (EPSG:4326) projection. The centroid area is proportional to population count." .lightbox}
+
+![](30-day-02/22/standard/plate-carrée.png){fig-align=center width=80% fig-alt="A map showing global population as orange centroid points aggregated on a hexagonal grid using a World Plate Carée (ESRI:54001) projection. The centroid area is proportional to population count." .lightbox}
+
+![](30-day-02/22/standard/craster-parabolic.png){fig-align=center width=80% fig-alt="A map showing global population as orange centroid points aggregated on a hexagonal grid using a World Craster Parabolic (ESRI:540046) projection. The centroid area is proportional to population count." .lightbox}
+:::
+
+::: {.callout-note appearance="minimal"}
+For the second set are more "exotic" projections where the projection with a different perspective a. North and South pole disk, b. two disk projections at 90° and 270° (ESRI:102498), and c. a projection centred on the Pacific Ocean (ESRI:54053). 
+
+The points are aggregated 2025 [#WorldPop](https://hub.worldpop.org/project/categories?id=3) 1km² aggregated data on a h3 (https://h3geo.org/) resolution 03 grid.
+
+2/3
+
+#Population #OpenData #30dayMapChallenge #CRSProjection
+:::
+
+::: {layout-ncol=1}
+![](30-day-02/22/exotic/world-poles-01.png){fig-align=center width=80% fig-alt="Two maps showing global population as orange centroid points aggregated on a hexagonal grid using a North pole and South pole disk projection. The centroid area is proportional to population count." .lightbox}
+
+![](30-day-02/22/exotic/circle-04.png){fig-align=center width=80% fig-alt="Two maps showing global population as orange centroid points aggregated on a hexagonal grid using a disk projection at 90° and 270° (ESRI:102498). The centroid area is proportional to population count." .lightbox}
+
+![](30-day-02/22/exotic/world-pacific-01.png){fig-align=center width=80% fig-alt="A map showing global population as orange centroid points aggregated on a hexagonal grid using a projection centred on the Pacific Ocean (ESRI:540046). The centroid area is proportional to population count." .lightbox}
+:::
+
+
+::: {.callout-note appearance="minimal"}
+The third set of projections are world maps using country specific projections: a. UK Ordnance Survey (EPSG:27700), b. New Zealand (EPSG:27200).
+
+The points are aggregated 2025 [#WorldPop](https://hub.worldpop.org/project/categories?id=3) 1km² aggregated data on a h3 (https://h3geo.org/) resolution 03 grid.
+
+3/3
+
+#Population #OpenData #30dayMapChallenge #CRSProjection
+:::
+
+::: {layout-ncol=2}
+![](30-day-02/22/overscale/ordnance-survey.png){fig-align=center width=80% fig-alt="A map showing global population as orange centroid points aggregated on a hexagonal grid using a Ordnance Survey GB36 projection (EPSG:27700). The centroid area is proportional to population count." .lightbox}
+
+![](30-day-02/22/overscale/new-zealand.png){fig-align=center width=80% fig-alt="A map showing global population as orange centroid points aggregated on a hexagonal grid using a New Zealand projection (EPSG:27200). The centroid area is proportional to population count." .lightbox}
+:::
+
+### [2026-11-23 "Senses: Taste"](https://fosstodon.org/@wnd/117665657252697777)
+
+::: {.callout-note appearance="minimal"}
+For the twenty third #30MapsInAMonth as the theme is taste, my thought was to map something salty. So here is an animation using [Copernicus Marine Service](https://marine.copernicus.eu) date showing the change in salinity of the Baltic Sea between the Summer Solstice in 2025 and 2026 (2025-06-21/2026-06-22).
+
+#Marine #Baltic #30dayMapChallenge
+:::
+
+
+::: {#fig-salt-water}
+
+{{< video ./30-day-02/23/salt-water-02.mp4
+    title="Baltic Salinity 2025-06-21/2026-06-22"
+    width="801%"
+    height="630%"
+    start="0"
+    aspect-ratio="6x7">}}
+    
+An Animation Showing the salinity of the Baltic Sea 2025-06-22/2026-06-21
+
+:::
+
+
+### [2026-11-24 "Network"](https://fosstodon.org/@wnd/117670811750033405)
+
+::: {.callout-note appearance="minimal"}
+For the twenty fourth #30MapsInAMonth the theme is network, so here is a map that shows a population watershed map for South Yorkshire with walking distance to rail and metro station and stops over the [Network Rail](https://www.networkrail.co.uk/who-we-are/transparency-and-ethics/transparency/open-data-feeds/) heavy-rail centre-line track model from the [Rail Data Marketplace (RDM)](https://raildata.org.uk).
+
+This uses the [Copernicus GHSL UCDB boundaries](https://human-settlement.emergency.copernicus.eu/ghs_ucdb_2024.php), [NaPTAN](https://beta-naptan.dft.gov.uk/) public-transport access points, population data from the [WorldPop](https://hub.worldpop.org/project/categories?id=3) 100m² dataset, and highway, road and path data for routing, scaled to show the number of people who might take that path.
+
+#Passenger #Metro #ShortestTravel #Station #30dayMapChallenge
+:::
+
+::: {layout-ncol=1}
+    ![](./30-day-02/24/sheffield-03.png){fig-align=center width=80% fig-alt="A map showing the walking routes in South Yorkshire using the 100m² WorldPop 2025 population locations and OS Open Road data. Metro and rail stations and stops are blue diamonds, walking routes orange lines with width scaled to the aggregated number of people on that route, and dark-blue lines are heavy-rail track." .lightbox}
+:::
+
+### [2026-11-25 "Is this a map?"](https://fosstodon.org/@wnd/117676198788353440)
+
+::: {.callout-note appearance="minimal"}
+
+For the twentieth-fifth #30MapsInAMonth the challenge is "is this a map?" which asks when does something stop being a map and become something else. This might be a Digital Elevation Model of the hills in Southern Pennines, or is it? 
+
+#30dayMapChallenge
+:::
+
+::: {layout-ncol=1}
+![](30-day-02/25/EN-DEM-02.png){fig-align=right width=60% fig-alt="A Digital Elevation Model (DEM) map with a Viridis colour scale indicating height with purple lowest and yellow highest points that overlay black 50m gradient contour lines." .lightbox}
+
+:::
+
+### [2026-11-26 "Water"](https://fosstodon.org/@wnd/117683470969060467)
+
+::: {.callout-note appearance="minimal"}
+As the twenty sixth #30MapsInAMonth the topic is #water, here is an animation showing June 2025 to 2026 global surface-water plankton-density using [Copernicus Marine service](https://marine.copernicus.eu) data.
+
+#marine #30dayMapChallenge
+:::
+
+::: {layout-ncol=1}
+![](30-day-02/26/ocean-plankton-2025.gif){fig-align=center width=80% fig-alt="An animation centred on the Pacific Ocean showing the variation in global surface-water plankton-density. Where yellow is lowest and dark purple highest density, the black-lines show plankton-density contours." .lightbox}
+
+:::
+
+### [2026-11-27 "New tool"](https://fosstodon.org/@wnd/117688597547016410)
+
+::: {.callout-note appearance="minimal"}
+For the twenty seventh #30MapsInAMonth here is a new tool. In the spirit of trying something new, this is where I got to with [Blender](https://github.com/domlysz/BlenderGIS). More a work in progress.
+
+#NewTool #30dayMapChallenge
+:::
+
+![](30-day-02/27/Berlin-05.png){fig-align=center width=80% fig-alt="A Digital Elevation Model (DEM) 3D model of central Berlin. Buildings are shown as grey polyhedra, and roads and metro paths as orange lines." .lightbox}
+
+### [2026-11-28 "Sense: Feeling"](https://fosstodon.org/@wnd/117693786502742300)
+
+::: {.callout-note appearance="minimal"}
+For the twenty eighth #30MapsInAMonth as the theme is a map of feelings, here is a map of "urban happiness". Or at least a summed rank of three factors the Happy City Index (https://happy-city-index.com/)  link to happiness (air-quality PM2.5 concentration, life expectancy at birth, and green-space per capita). Based on the Global Human Settlement Layer (GHSL) (https://human-settlement.emergency.copernicus.eu/ghs_ucdb_2024.php) database. The visualisation then shows summed rank. 
+
+As the visualisation is fairly meaningless, there is an interactive version here https://anisotropi4.github.io/28/.
+
+#feeling #happiness #OpenData #30dayMapChallenge 
+:::
+
+::: {layout-ncol=1}
+![](30-day-02/28/happiness-01.png){fig-align=center width=80% fig-alt="A global map showing urban centres coloured according to the summed rank based on the GHSL air quality, longevity and green-space measurements. The scale is arbitrary and is where yellow is 'happiest' and dark purple 'least happy'." .lightbox}
+
+:::
+
+### [2026-11-29 "Raster"](https://fosstodon.org/@wnd/117699682177509979)
+
+::: {.callout-note appearance="minimal"}
+For the twenty ninth #30MapsInAMonth the theme is about using raster data. So here is a Digital Elevation Model (DEM) visualisation with a difference. Here are the heights of the trees in Berlin using the open [vegetation height dataset](https://daten.berlin.de/datensaetze/vegetationshohen-2020-umweltatlas-b3a1d6a1).
+
+#Raster #Bäumen #Berlin #OpenData #30dayMapChallenge
+:::
+
+::: {layout-ncol=1}
+![](30-day-02/29/Berlin-03.png){fig-align=center width=80% fig-alt="A map of Berlin with roads and rivers in white and vegetation colored according to height. From dark purple for the lowest ground cover to yellow for areas with the tallest trees." .lightbox}
+:::
+
+### [2025-11-30 "Pen & paper"](https://fosstodon.org/@wnd/117707149730748646)
+
+::: {.callout-note appearance="minimal"}
+For the thirtieth* #30MapsInAMonth the theme is "hand-drawn", so here is a map drawn on a paper-bag showing my route home from the railway station, home on the bus, with walking to the bus-stop and then home.
+
+\* and final
+
+#30dayMapChallenge #PublicTransport #intermodal
+:::
+
+::: {layout-ncol=1}
+![](30-day-02/30/bus-home-04.png){fig-align=center width=80% fig-alt="A picture of a yellow and white striped paper bag with a schematic map of the walking and bus route from railway station (shown as a black rectangle) to home shown as a black ink line. Bus stops are shown as circles." .lightbox}
+
+:::
+
+### [Schlusssatz](https://fosstodon.org/@wnd/117713032221675297)
+::: {.callout-note appearance="minimal"}
+For those interested in such things, #30DayOfMaps is over. My limited contribution was brought to you by plankton, wildfire and a theoretical global high-speed railway network.
+
+I will post a retrospective shortly here, with open data sources and when upon the weird is with me code.
+
+As a retrospective here are [last years efforts](https://anisotropi4.github.io/shed/30daymapchallenge.html).
+:::
+
+::: {layout-ncol=1}
+![](30-day-02/image/the-end.jpg){fig-align=center width=80% fig-alt="The words 'That's all Folks!' and concentric red circles in a bullseye pattern. The sans serif font  accompanied the end of Waner Looney Tunes cartoons." .lightbox}
+
+:::
+
+## [How It Ends]()
+
+
+This has been work and again took up more time than it should have but with planning it was a lot more sane. I also did some interesting stuff, I have found a way to do multi-layer interactive maps using [lonboard](https://developmentseed.org/lonboard/latest/). It was a scale up, with some global-maps, [h3](https://h3geo.org/) and [a5](https://a5geo.org/), more [Coopernicus](https://human-settlement.emergency.copernicus.eu/), [WorldPop](https://hub.worldpop.org/) and lots more #Berlin.
+
+Making things that are nice to look at, learning new stuff, and the general interaction and feedback makes it worth it though.
+
+TL;DR some people still liked it and I learnt some stuff. Maybe that's enough.
