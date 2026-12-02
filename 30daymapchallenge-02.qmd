@@ -531,7 +531,7 @@ As the visualisation is fairly meaningless, there is an interactive version here
 :::
 
 ::: {layout-ncol=1}
-![](30-day-02/28/happiness-01.png){fig-align=center width=80% fig-alt="A global map showing urban centres coloured according to the summed rank based on the GHSL air quality, longevity and green-space measurements. The scale is arbitrary and is where yellow is 'happiest' and dark purple 'least happy'." .lightbox}
+![](30-day-02/28/happiness-02.png){fig-align=center width=80% fig-alt="A global map showing urban centres coloured according to the summed rank based on the GHSL air quality, longevity and green-space measurements. The scale is arbitrary and is where yellow is 'happiest' and dark purple 'least happy'." .lightbox}
 
 :::
 
