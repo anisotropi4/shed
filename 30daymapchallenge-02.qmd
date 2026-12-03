@@ -457,7 +457,7 @@ For the twenty third #30MapsInAMonth as the theme is taste, my thought was to ma
 
 ::: {#fig-salt-water}
 
-{{< video https://youtube.com/shorts/ixue0FS09Dw
+{{< video https://github.com/anisotropi4/shed/blob/main/30-day-02/23/salt-water-02.mp4?raw=true
     title="Baltic Salinity 2025-06-21/2026-06-22"
     width="801%"
     height="630%"
