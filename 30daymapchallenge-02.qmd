@@ -338,7 +338,7 @@ The animation shows particulates density with dark purple as lowest and yellow h
 ::: {#fig-wild-fire}
 
 
-{{< video 30-day-02/19/wild-fire-03.mp4
+{{< video https://youtu.be/-dZCwxI4n00
     title="European Wildfire 2026-06-01/2026-06-30"
     width=720
     height=405
@@ -457,7 +457,7 @@ For the twenty third #30MapsInAMonth as the theme is taste, my thought was to ma
 
 ::: {#fig-salt-water}
 
-{{< video ./30-day-02/23/salt-water-02.mp4
+{{< video https://youtube.com/shorts/ixue0FS09Dw
     title="Baltic Salinity 2025-06-21/2026-06-22"
     width="801%"
     height="630%"
