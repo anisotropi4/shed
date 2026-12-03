@@ -480,7 +480,8 @@ This uses the [Copernicus GHSL UCDB boundaries](https://human-settlement.emergen
 :::
 
 ::: {layout-ncol=1}
-    ![](./30-day-02/24/sheffield-03.png){fig-align=center width=80% fig-alt="A map showing the walking routes in South Yorkshire using the 100m² WorldPop 2025 population locations and OS Open Road data. Metro and rail stations and stops are blue diamonds, walking routes orange lines with width scaled to the aggregated number of people on that route, and dark-blue lines are heavy-rail track." .lightbox}
+![](./30-day-02/24/sheffield-03.png){fig-align=center width=80% fig-alt="A map showing the walking routes in South Yorkshire using the 100m² WorldPop 2025 population locations and OS Open Road data. Metro and rail stations and stops are blue diamonds, walking routes orange lines with width scaled to the aggregated number of people on that route, and dark-blue lines are heavy-rail track." .lightbox}
+
 :::
 
 ### [2026-11-25 "Is this a map?"](https://fosstodon.org/@wnd/117676198788353440)
